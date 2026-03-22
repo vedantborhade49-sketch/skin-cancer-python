@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Models (>100MB)
+skin_cancer_model.h5
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
